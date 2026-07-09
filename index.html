@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Studio — Web Design & Development Agency</title>
+    <meta name="description"
+        content="Nova Studio designs and builds fast, modern, conversion-focused websites for ambitious brands. Explore our work, services, and process.">
+    <meta name="theme-color" content="#0a0d1f">
+
+    <!-- Fonts: Sora for display, Inter for body/utility -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ================= NAVIGATION ================= -->
+    <header class="navbar" id="navbar">
+        <nav class="nav-container" aria-label="Primary">
+            <a href="#home" class="nav-logo" aria-label="Nova Studio home">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14 1L26 14L14 27L2 14L14 1Z" stroke="url(#navGrad)" stroke-width="2" />
+                        <circle cx="14" cy="14" r="4" fill="url(#navGrad)" />
+                        <defs>
+                            <linearGradient id="navGrad" x1="2" y1="1" x2="26" y2="27" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#8B5CF6" />
+                                <stop offset="1" stop-color="#3B82F6" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                Nova Studio
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary nav-cta">Start a Project</a>
+
+            <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"
+                aria-controls="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <!-- Mobile menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="#contact" class="btn btn-primary mobile-cta">Start a Project</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="home">
+            <div class="hero-bg" aria-hidden="true">
+                <div class="orb orb-purple"></div>
+                <div class="orb orb-blue"></div>
+                <div class="grid-overlay"></div>
+            </div>
+
+            <div class="hero-inner">
+                <p class="eyebrow reveal">Web Design &amp; Development Studio</p>
+                <h1 class="hero-title reveal">
+                    We Build Digital Experiences That <span class="text-gradient">Grow Your Business</span>
+                </h1>
+                <p class="hero-desc reveal">
+                    Nova Studio designs and develops fast, modern, conversion‑focused websites for
+                    brands that refuse to look ordinary. From first sketch to final launch, we build
+                    the digital experience your business deserves.
+                </p>
+                <div class="hero-actions reveal">
+                    <a href="#projects" class="btn btn-primary">View Our Work</a>
+                    <a href="#contact" class="btn btn-outline">Start Your Project</a>
+                </div>
+
+                <div class="hero-floating-cards reveal" aria-hidden="true">
+                    <div class="float-card card-one">
+                        <span class="dot green"></span> Site performance <strong>98/100</strong>
+                    </div>
+                    <div class="float-card card-two">
+                        <span class="metric-gradient">+164%</span> avg. conversion lift
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TRUSTED BY ================= -->
+        <section class="trusted" aria-label="Trusted by ambitious brands">
+            <p class="trusted-label reveal">Trusted by ambitious brands</p>
+            <div class="logo-row reveal">
+                <span class="brand-logo">Arclight</span>
+                <span class="brand-logo">Kestrel &amp; Co.</span>
+                <span class="brand-logo">Meridian</span>
+                <span class="brand-logo">Northfolk</span>
+                <span class="brand-logo">Vantage Labs</span>
+                <span class="brand-logo">Wren Digital</span>
+            </div>
+        </section>
+
+        <!-- ================= SERVICES ================= -->
+        <section class="services" id="services">
+            <div class="section-head">
+                <p class="eyebrow reveal">What We Do</p>
+                <h2 class="section-title reveal">Services built for growth</h2>
+                <p class="section-desc reveal">Every engagement pairs strategic design with clean,
+                    scalable code — so your site looks sharp and performs even sharper.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M3 5.5C3 4.12 4.12 3 5.5 3h13C19.88 3 21 4.12 21 5.5v13c0 1.38-1.12 2.5-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13Z"
+                                stroke="currentColor" stroke-width="1.6" />
+                            <path d="M3 8.5h18M8 8.5V21" stroke="currentColor" stroke-width="1.6" />
+                        </svg>
+                    </div>
+                    <h3>Website Design</h3>
+                    <p>Custom visual identities and layouts crafted around your brand and your customers, not a generic
+                        theme.</p>
+                    <a href="#contact" class="card-link">Learn More <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                            <path d="m8 9-4 4 4 4M16 9l4 4-4 4M13 5l-2 15" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Frontend Development</h3>
+                    <p>Pixel-accurate builds with clean, maintainable code — fast to load and easy to extend.</p>
+                    <a href="#contact" class="card-link">Learn More <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                            <rect x="6" y="2" width="12" height="20" rx="2" stroke="currentColor" stroke-width="1.6" />
+                            <path d="M10 18h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Responsive Websites</h3>
+                    <p>Every layout is tested and tuned across mobile, tablet, and desktop for a flawless fit.</p>
+                    <a href="#contact" class="card-link">Learn More <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 20V10M12 20V4M20 20v-7" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3>Landing Page Development</h3>
+                    <p>High-converting pages built to turn visitors into leads, demos, and paying customers.</p>
+                    <a href="#contact" class="card-link">Learn More <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                            <path d="M21 12a9 9 0 1 1-3.5-7.14" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" />
+                            <path d="M21 3v6h-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Website Redesign</h3>
+                    <p>We modernize outdated sites — improving usability, aesthetics, and conversion without losing what
+                        already works.</p>
+                    <a href="#contact" class="card-link">Learn More <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="service-card reveal">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                            <path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" stroke="currentColor" stroke-width="1.6"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3>Performance Optimization</h3>
+                    <p>We audit and tune load times, Core Web Vitals, and SEO fundamentals so your site earns its
+                        traffic.</p>
+                    <a href="#contact" class="card-link">Learn More <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+        <section class="projects" id="projects">
+            <div class="section-head">
+                <p class="eyebrow reveal">Selected Work</p>
+                <h2 class="section-title reveal">Featured projects</h2>
+                <p class="section-desc reveal">A look at recent work across e‑commerce, fintech, and hospitality.</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card reveal">
+                    <div class="project-image project-image--urbanwear">
+                        <span class="project-category">E‑commerce · Fashion</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>UrbanWear</h3>
+                        <p>A bold, mobile-first storefront for a streetwear label, built to move inventory fast during
+                            drop launches.</p>
+                        <ul class="tech-list">
+                            <li>Shopify</li>
+                            <li>JavaScript</li>
+                            <li>GSAP</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline btn-small">View Project</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image project-image--finora">
+                        <span class="project-category">Fintech · Dashboard</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Finora</h3>
+                        <p>A clean, data-dense dashboard that turns complex financial reporting into a product people
+                            enjoy using.</p>
+                        <ul class="tech-list">
+                            <li>React</li>
+                            <li>Chart.js</li>
+                            <li>Node.js</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline btn-small">View Project</a>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-image project-image--olive">
+                        <span class="project-category">Hospitality · Restaurant</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Olive Kitchen</h3>
+                        <p>A warm, appetite-driving site for a family-run kitchen, with online reservations built
+                            directly in.</p>
+                        <ul class="tech-list">
+                            <li>HTML/CSS</li>
+                            <li>JavaScript</li>
+                            <li>Webflow</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline btn-small">View Project</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT ================= -->
+        <section class="about" id="about">
+            <div class="about-grid">
+                <div class="about-copy">
+                    <p class="eyebrow reveal">About Nova Studio</p>
+                    <h2 class="section-title reveal">Creative design, meets clean development</h2>
+                    <p class="section-desc reveal">
+                        Nova Studio combines thoughtful creative design with clean, dependable development
+                        to build websites that actually help businesses grow. We're a small team that
+                        treats every project like our own — no bloated processes, no cut corners, just
+                        considered work that performs.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="25" data-suffix="+">0</span>
+                        <span class="stat-label">Projects Completed</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="20" data-suffix="+">0</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="3" data-suffix="+">0</span>
+                        <span class="stat-label">Years of Experience</span>
+                    </div>
+                    <div class="stat-card reveal">
+                        <span class="stat-number" data-target="100" data-suffix="%">0</span>
+                        <span class="stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROCESS ================= -->
+        <section class="process" id="process">
+            <div class="section-head">
+                <p class="eyebrow reveal">How We Work</p>
+                <h2 class="section-title reveal">A process built for clarity</h2>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-step reveal">
+                    <span class="step-index">01</span>
+                    <h3>Discovery</h3>
+                    <p>We learn your business, audience, and goals before a single pixel is placed.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-index">02</span>
+                    <h3>Strategy &amp; Design</h3>
+                    <p>We map the site structure and design a visual system tailored to your brand.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-index">03</span>
+                    <h3>Development</h3>
+                    <p>We build with clean, performant code — tested across every device along the way.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-index">04</span>
+                    <h3>Launch &amp; Support</h3>
+                    <p>We ship the site and stay close after launch to help it keep performing.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TESTIMONIALS ================= -->
+        <section class="testimonials" id="testimonials">
+            <div class="section-head">
+                <p class="eyebrow reveal">Client Words</p>
+                <h2 class="section-title reveal">What clients say</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <figure class="testimonial-card reveal">
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>Nova Studio rebuilt our site in weeks, not months. Our bounce rate dropped almost
+                        immediately and the team was easy to work with the whole way.</blockquote>
+                    <figcaption>
+                        <span class="avatar" aria-hidden="true">EM</span>
+                        <div>
+                            <strong>Elena Marsh</strong>
+                            <span>Founder, Kestrel &amp; Co.</span>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <figure class="testimonial-card reveal">
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>They understood our brand faster than any agency we'd worked with before. The final site
+                        felt like us, just sharper.</blockquote>
+                    <figcaption>
+                        <span class="avatar" aria-hidden="true">DC</span>
+                        <div>
+                            <strong>Daniel Cho</strong>
+                            <span>Marketing Lead, Meridian</span>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <figure class="testimonial-card reveal">
+                    <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                    <blockquote>Communication was clear from kickoff to launch. No surprises, no delays — just a
+                        genuinely great website.</blockquote>
+                    <figcaption>
+                        <span class="avatar" aria-hidden="true">RP</span>
+                        <div>
+                            <strong>Riya Patel</strong>
+                            <span>Owner, Olive Kitchen</span>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ================= CTA ================= -->
+        <section class="cta">
+            <div class="cta-inner reveal">
+                <h2>Have an Idea? Let's Build Something Amazing.</h2>
+                <a href="#contact" class="btn btn-primary btn-large">Start a Project</a>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+        <section class="contact" id="contact">
+            <div class="contact-grid">
+                <div class="contact-copy">
+                    <p class="eyebrow reveal">Get In Touch</p>
+                    <h2 class="section-title reveal">Tell us about your project</h2>
+                    <p class="section-desc reveal">Share a few details and we'll get back to you within one business
+                        day.</p>
+
+                    <ul class="contact-info reveal">
+                        <li>hello@novastudio.design</li>
+                        <li>Mon – Fri, 9am – 6pm</li>
+                    </ul>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company" autocomplete="organization">
+                            <span class="error-message" id="companyError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Project Budget</label>
+                            <select id="budget" name="budget" required>
+                                <option value="" disabled selected>Select a range</option>
+                                <option value="under-5k">Under $5,000</option>
+                                <option value="5k-15k">$5,000 – $15,000</option>
+                                <option value="15k-30k">$15,000 – $30,000</option>
+                                <option value="30k-plus">$30,000+</option>
+                            </select>
+                            <span class="error-message" id="budgetError"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="details">Project Details</label>
+                        <textarea id="details" name="details" rows="5" required
+                            placeholder="Tell us a bit about what you're looking to build..."></textarea>
+                        <span class="error-message" id="detailsError"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large form-submit">Send Message</button>
+
+                    <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.6" />
+                            <path d="m8 12.5 2.5 2.5L16 9.5" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <div>
+                            <strong>Message sent.</strong>
+                            <p>Thanks for reaching out — we'll be in touch within one business day. (This is a demo
+                                form; no data was sent.)</p>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo footer-logo">
+                    <span class="logo-mark" aria-hidden="true">
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14 1L26 14L14 27L2 14L14 1Z" stroke="url(#footGrad)" stroke-width="2" />
+                            <circle cx="14" cy="14" r="4" fill="url(#footGrad)" />
+                            <defs>
+                                <linearGradient id="footGrad" x1="2" y1="1" x2="26" y2="27"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#8B5CF6" />
+                                    <stop offset="1" stop-color="#3B82F6" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </span>
+                    Nova Studio
+                </a>
+                <p>Designed and developed with passion.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Footer">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-contact">
+                <span>hello@novastudio.design</span>
+                <div class="social-icons">
+                    <a href="#" aria-label="Nova Studio on Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M22 5.9c-.7.3-1.5.6-2.3.7.8-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7A11.6 11.6 0 0 1 3.4 4.6a4.1 4.1 0 0 0 1.3 5.5c-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.6 3.3 4a4.1 4.1 0 0 1-1.9.1c.5 1.6 2 2.8 3.8 2.9A8.2 8.2 0 0 1 2 18.4a11.6 11.6 0 0 0 6.3 1.9c7.5 0 11.7-6.3 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1Z"
+                                stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Nova Studio on Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.4" />
+                            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Nova Studio on LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.4" />
+                            <path d="M7.5 10.5v6M7.5 7.5v.01M12 16.5v-3.7c0-1.5 1-2.3 2.2-2.3 1.2 0 1.8.9 1.8 2.3v3.7"
+                                stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Nova Studio. All rights reserved.</p>
+            <p class="footer-note">Concept website created as a personal portfolio demonstration.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
